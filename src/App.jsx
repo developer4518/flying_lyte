@@ -40,6 +40,7 @@ const CancellationPolicyPage = lazy(() => import("./Pages/CancellationPolicyPage
 
 // Packages
 const PackageSection = lazy(() => import("./modules/packages/PackageSection"));
+const FestivePage = lazy(() => import("./Pages/FestivePage"));
 const PackageDetails = lazy(() => import("./modules/packages/PackageDetail"));
 const PackageBookingSuccess = lazy(() => import("./modules/packages/PackageBookingSuccess"));
 
@@ -178,6 +179,7 @@ const App = () => {
           />
 
           {/* Packages */}
+          <Route path="/christmas-new-year" element={<FestivePage />} />
           <Route path="/packages" element={<PackageSection limit={8} appearance="page-model2" />} />
           <Route path="/packages/:slug" element={<PackageDetails />} />
           <Route

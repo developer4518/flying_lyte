@@ -10,6 +10,7 @@ import MoreNavigation from "./MoreNavigation";
 
 const navLinks = [
   { name: "Home", path: "/" },
+  { name: "Xmas & New Year", path: "/christmas-new-year", festive: true },
   { name: "Packages", path: "/packages" },
   { name: "Flights", path: "/flights" },
   { name: "Hotels", path: "/hotels" },
@@ -229,7 +230,7 @@ const Navbar = () => {
                     to={item.path}
                     aria-current={isActive(item.path) ? "page" : undefined}
                     onClick={(e) => handleNavClick(e, item)}
-                    className={`fl-nav__desktop-link relative block rounded-full px-4 py-2 text-sm font-semibold transition-all duration-300 ${isActive(item.path)
+                    className={`fl-nav__desktop-link ${item.festive ? "fl-nav__festive" : ""} relative block rounded-full px-4 py-2 text-sm font-semibold transition-all duration-300 ${isActive(item.path)
                       ? "fl-nav__active bg-[#E6B35C]/15 text-[#E6B35C] shadow-[inset_0_0_0_1px_rgba(230,179,92,0.25)]"
                       : "fl-nav__idle text-gray-300 hover:bg-white/5 hover:text-[#E6B35C]"
                       }`}
@@ -391,7 +392,7 @@ const Navbar = () => {
                   onClick={() => {
                     handleReloadNavigate(item.path);
                   }}
-                  className={`fl-nav__mobile-link group flex min-h-10 items-center justify-between rounded-xl border px-3.5 py-2 text-left text-[13px] font-semibold transition-colors duration-200 ${isActive(item.path)
+                  className={`fl-nav__mobile-link ${item.festive ? "fl-nav__festive" : ""} group flex min-h-10 items-center justify-between rounded-xl border px-3.5 py-2 text-left text-[13px] font-semibold transition-colors duration-200 ${isActive(item.path)
                     ? "fl-nav__active border-[#E6B35C]/60 bg-[#E6B35C] text-black shadow-[0_6px_18px_rgba(230,179,92,0.18)]"
                     : "fl-nav__idle border-white/5 bg-white/[0.035] text-gray-200 hover:border-[#E6B35C]/20 hover:bg-white/[0.07] hover:text-[#E6B35C]"
                     }`}
