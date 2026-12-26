@@ -206,3 +206,109 @@
 @media (prefers-reduced-motion: reduce) {
   .fl-about-studio[data-fl-theme="model2"] :is(a, svg) { transition: none; }
 }
+
+/* Udyam MSME Registration Card */
+.fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  margin-top: 20px;
+  padding: 26px 28px;
+  background: var(--about-surface);
+  border: 1px solid var(--about-line);
+  border-left: 3px solid var(--about-accent);
+  border-radius: 5px;
+}
+
+.fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  color: var(--about-green);
+  background: var(--about-soft);
+  border: 1px solid var(--about-line);
+  border-radius: 5px;
+}
+
+.fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam-content {
+  min-width: 0;
+}
+
+.fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam-label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--about-accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.fl-about-studio.fl-about-page[data-fl-theme="model2"] .fl-about-studio__udyam h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+.fl-about-studio.fl-about-page[data-fl-theme="model2"] .fl-about-studio__udyam p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam-number {
+  margin-top: 8px !important;
+  overflow-wrap: anywhere;
+}
+
+.fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam-number strong {
+  display: inline-block;
+  margin-left: 8px;
+  color: var(--about-ink);
+  font-weight: 650;
+}
+
+.fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid var(--about-accent);
+  border-radius: 4px;
+  color: var(--about-ink);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 767px) {
+  .fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 12px;
+    padding: 16px;
+    margin-top: 16px;
+  }
+
+  .fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .fl-about-studio.fl-about-page[data-fl-theme="model2"] .fl-about-studio__udyam h3 {
+    font-size: 19px;
+  }
+
+  .fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam-number strong {
+    display: block;
+    margin: 4px 0 0;
+  }
+
+  .fl-about-studio[data-fl-theme="model2"] .fl-about-studio__udyam-link {
+    grid-column: 1 / -1;
+    justify-self: start;
+    white-space: normal;
+  }
+}

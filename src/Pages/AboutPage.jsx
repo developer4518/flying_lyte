@@ -3,6 +3,7 @@ import { motion as Motion, useReducedMotion } from "framer-motion";
 import {
   ArrowDown, ArrowUpRight, Calendar, Check, Compass, Globe,
   HeartHandshake, Hotel, Layers3, MessageCircle, Package, Plane,
+  ShieldCheck,
 } from "lucide-react";
 import SEO from "../components/SEO";
 import TestimonialsSection from "./TestimonialsSection";
@@ -119,6 +120,47 @@ export default function AboutPage() {
             <p>FlyingLyte is owned by Samaksh Jain. Explore our travel services or speak with our team about the journey you have in mind.</p>
             <Link to="/contact" className="fl-about-studio__quiet-link">Connect with our team <ArrowUpRight size={16} aria-hidden="true" /></Link>
           </div>
+        </Motion.aside>
+
+        {/* Udyam MSME Registration */}
+        <Motion.aside
+          {...reveal}
+          className="fl-about-studio__udyam"
+          aria-labelledby="about-udyam-title"
+        >
+          <div className="fl-about-studio__udyam-icon" aria-hidden="true">
+            <ShieldCheck size={28} strokeWidth={1.5} />
+          </div>
+
+          <div className="fl-about-studio__udyam-content">
+            <span className="fl-about-studio__udyam-label">
+              BUSINESS REGISTRATION
+            </span>
+
+            <h3 id="about-udyam-title">
+              Udyam Registered MSME
+            </h3>
+
+            <p>
+              FLYING LYTE · Micro Enterprise (Services)
+            </p>
+
+            <p className="fl-about-studio__udyam-number">
+              Udyam Registration No.
+              <strong>UDYAM-DL-02-0111265</strong>
+            </p>
+          </div>
+
+          <a
+            href="/documents/udyam-registration-certificate.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            type="application/pdf"
+            className="fl-about-studio__udyam-link"
+          >
+            View Certificate
+            <ArrowUpRight size={16} aria-hidden="true" />
+          </a>
         </Motion.aside>
       </section>
 

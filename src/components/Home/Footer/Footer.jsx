@@ -89,6 +89,16 @@ const Footer = () => {
                 <span className="fl-footer__gst-label">GSTIN:</span>
                 <span>07AALFF0579Q1ZP</span>
               </div>
+
+              {/* Udyam Registration Number */}
+              <div className="fl-footer__gst flex-wrap">
+                <span className="fl-footer__gst-label">
+                  Udyam Reg. No.:
+                </span>
+                <span className="break-words">
+                  UDYAM-DL-02-0111265
+                </span>
+              </div>
             </div>
           </div>
 
