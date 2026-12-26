@@ -1,4 +1,12 @@
+
 {
+  "redirects": [
+    {
+      "source": "/blogs/astonishing-kashmir-travel-guide-2026",
+      "destination": "/blogs/kashmir-trip-from-delhi-in-winter",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/((?!robots.txt|sitemap.xml|favicon.ico|images/.*|assets/.*).*)",
